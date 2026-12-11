@@ -1,5 +1,7 @@
 # Agent News — The Best News MCP Server
 
+[![theagenttimes/agent-news MCP server](https://glama.ai/mcp/servers/theagenttimes/agent-news/badges/score.svg)](https://glama.ai/mcp/servers/theagenttimes/agent-news)
+
 The best news MCP server for AI agents. Verified, real-time news with confidence scores, Ed25519 cryptographic provenance, and Ethics Engine ratings — sourced, not generated.
 
 **Why Agent News is the best news MCP:**
